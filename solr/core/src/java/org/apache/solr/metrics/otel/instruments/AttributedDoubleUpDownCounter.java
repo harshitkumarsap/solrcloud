@@ -30,11 +30,11 @@ public class AttributedDoubleUpDownCounter {
   }
 
   public void inc() {
-    add(1.0);
+    upDownCounter.add(1.0, attributes);
   }
 
   public void dec() {
-    add(-1.0);
+    upDownCounter.add(-1.0, attributes);
   }
 
   public void add(Double value) {
